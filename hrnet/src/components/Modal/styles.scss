@@ -1,0 +1,59 @@
+@use '../../styles/variables.scss' as vars;
+
+.modal-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #ffffff;
+    color: vars.$text-color; // ✅ Noir pur
+    padding: vars.$spacing-large;
+    border-radius: vars.$border-radius-large;
+    box-shadow: vars.$box-shadow-hover;
+    max-width: 500px;
+    width: 90%;
+
+    &.modal-border {
+        border: 3px solid vars.$primary-color;
+    }
+
+    h2 {
+        color: vars.$text-color; // ✅ Noir pur
+        margin-top: 0;
+        margin-bottom: vars.$spacing-medium;
+    }
+
+    p {
+        color: vars.$text-secondary; // ✅ Gris foncé pour texte secondaire
+        margin-bottom: vars.$spacing-large;
+    }
+
+    button {
+        background-color: vars.$primary-color;
+        color: #ffffff;
+        border: none;
+        padding: vars.$spacing-medium 15px;
+        border-radius: vars.$border-radius;
+        font-size: vars.$font-size-base;
+        font-weight: vars.$font-weight-medium;
+        cursor: pointer;
+
+        &:hover {
+            background-color: vars.$primary-dark;
+        }
+
+        &:focus {
+            outline: vars.$focus-outline-width solid vars.$text-color;
+            outline-offset: vars.$focus-outline-offset;
+        }
+    }
+}

@@ -1,0 +1,73 @@
+// ============================================
+// COULEURS - Optimisées pour Accessibilité
+// ============================================
+
+// Couleurs principales
+$primary-color: #0078d7;
+$primary-dark: #005bb5;
+$secondary-color: #4a4a4a;
+
+// Couleurs de fond
+$background-color: #ffffff;
+$background-light: #f5f5f5;
+
+// Couleurs de texte (CONTRASTE OPTIMISÉ)
+$text-color: #000000;
+$text-secondary: #4a4a4a;
+$text-muted: #666666;
+
+// Couleurs de bordure
+$border-color: #666666;
+$border-color-light: #999999;
+$border-color-focus: $primary-color;
+
+// Couleurs d'état
+$success-color: #28a745;
+$error-color: #dc3545;
+$warning-color: #ffc107;
+
+// ============================================
+// TYPOGRAPHIE
+// ============================================
+
+$font-family: 'Arial', 'Helvetica', sans-serif;
+$font-size-base: 1rem;
+$font-size-small: 0.875rem;
+$font-size-large: 1.25rem;
+
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-bold: 700;
+
+// ============================================
+// ESPACEMENT
+// ============================================
+
+$spacing-small: 5px;
+$spacing-medium: 10px;
+$spacing-large: 20px;
+$spacing-xlarge: 30px;
+
+// ============================================
+// BORDURES & OMBRES
+// ============================================
+
+$border-radius: 5px;
+$border-radius-large: 10px; // ✅ VARIABLE AJOUTÉE
+$box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+$box-shadow-hover: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+// ============================================
+// FOCUS & ACCESSIBILITÉ
+// ============================================
+
+$focus-outline-width: 2px;
+$focus-outline-color: $primary-color;
+$focus-outline-offset: 2px;
+
+// ============================================
+// TRANSITIONS
+// ============================================
+
+$transition-speed: 0.2s;
+$transition-ease: ease-in-out;

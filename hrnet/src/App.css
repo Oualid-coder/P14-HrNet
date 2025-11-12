@@ -1,0 +1,153 @@
+/* ===========================
+   STYLES GÉNÉRAUX
+   =========================== */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Arial", sans-serif;
+  background-color: #f9f9f9;
+}
+
+h1,
+h2 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+/* ===========================
+   FORMULAIRES
+   =========================== */
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #444;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+  width: 100%;
+  max-width: 300px;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Pour laisser un peu d'espace après le champ */
+input[type="text"] + label,
+input[type="number"] + label,
+select + label {
+  margin-top: 1.2rem;
+}
+
+/* Champ datepicker (ex. react-datepicker) : on peut l'ajuster */
+.react-datepicker-wrapper {
+  display: inline-block;
+  width: 100%;
+  max-width: 300px;
+}
+.react-datepicker__input-container input {
+  width: 100%;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.address {
+  margin-top: 1rem;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 4px;
+}
+
+.address legend {
+  font-weight: 600;
+  padding: 0 0.5rem;
+  color: #444;
+}
+
+/* ===========================
+   BOUTON
+   =========================== */
+
+button {
+  width: fit-content;
+  padding: 0.6rem 1.2rem;
+  margin-top: 1.5rem;
+  background-color: #007bff; /* Couleur primaire (bleu) */
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #0056b3; /* Teinte plus sombre au survol */
+}
+
+/* ===========================
+   MODAL (confirmation)
+   =========================== */
+
+.modal {
+  position: fixed;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -30%);
+  background-color: #fff;
+  padding: 1.5rem 2rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  z-index: 9999;
+}
+
+.modal button {
+  margin-top: 1rem;
+}
+
+/* ===========================
+   TABLEAU
+   =========================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.75rem;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #f3f3f3;
+  font-weight: 600;
+}
+
+tr:hover {
+  background-color: #f8f8f8; /* effet hover */
+}
+
+/* Pagination, etc. (si ton composant DataTable le supporte) */

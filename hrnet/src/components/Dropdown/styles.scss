@@ -1,0 +1,47 @@
+@use "sass:color";
+@use '../../styles/variables.scss' as vars;
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+
+  button {
+    background-color: color.adjust(vars.$primary-color, $lightness: -10%);
+    color: #fff;
+    padding: vars.$spacing-medium vars.$spacing-large;
+    border: none;
+    border-radius: vars.$border-radius;
+    font-size: vars.$font-size-base;
+    cursor: pointer;
+    transition: background 0.2s;
+
+    &:hover {
+        background-color: color.adjust(vars.$primary-color, $lightness: -10%);
+    }
+  }
+
+  .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    min-width: 150px;
+    background-color: #fff;
+    border: 1px solid vars.$border-color;
+    border-radius: vars.$border-radius;
+    box-shadow: vars.$box-shadow;
+    padding: vars.$spacing-small 0;
+
+    .dropdown-item {
+      padding: vars.$spacing-medium vars.$spacing-large;
+      font-size: vars.$font-size-base;
+      color: vars.$text-color;
+      cursor: pointer;
+      transition: background 0.2s;
+
+      &:hover {
+        background-color: color.adjust(vars.$background-color, $lightness: 20%);
+      }
+    }
+  }
+}
