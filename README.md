@@ -18,7 +18,7 @@ Le dépôt comporte deux branches :
 - **Création d'un employé** (`index.html`) : prénom, nom, date de naissance, date d'entrée, adresse (rue, ville, État, code postal) et département. L'enregistrement ajoute l'employé dans le `localStorage` du navigateur (clé `employees`) et affiche une fenêtre modale de confirmation.
 - **Liste des employés** (`employee-list.html`) : tableau alimenté par le `localStorage`, avec tri, recherche et pagination fournis par DataTables.
 
-Il n'y a ni serveur ni base de données : les données restent dans le navigateur.
+Les données restent dans le navigateur, sans serveur ni base de données.
 
 ### Stack
 
@@ -48,7 +48,7 @@ Le sélecteur de date `jquery.datetimepicker` est fourni en local (fichiers `jqu
 
 ### Prérequis, installation et lancement
 
-Aucune dépendance à installer et aucune étape de build : il n'y a pas de `package.json` sur cette branche. Un navigateur et un accès à Internet (bibliothèques chargées par CDN) suffisent.
+Aucune dépendance à installer et aucune étape de build. Un navigateur et un accès à Internet (bibliothèques chargées par CDN) suffisent.
 
 ```bash
 git clone https://github.com/Oualid-coder/P14-HrNet.git
@@ -56,18 +56,6 @@ cd P14-HrNet
 ```
 
 Ouvrir ensuite `index.html` dans un navigateur.
-
-### Tests
-
-Aucun test.
-
-### Variables d'environnement
-
-Aucune.
-
-### Déploiement / CI
-
-Aucune configuration de déploiement ni d'intégration continue.
 
 ## Branche `react-conversion`
 
@@ -95,14 +83,3 @@ npm run dev       # serveur de développement Vite
 npm run build     # build de production
 npm run lint      # ESLint
 ```
-
-Cette branche ne contient pas de tests et ne définit pas de script `test`.
-
-## Points à confirmer
-
-- La version React n'est pas fusionnée dans `main` : la branche par défaut ne présente que l'application jQuery d'origine.
-- Sur `react-conversion`, `hrnet/package.json` déclare aussi `@reduxjs/toolkit`, `react-redux`, `react-table` et `react-datetime`, qui ne sont importés nulle part dans `hrnet/src/` (l'état passe par un contexte React).
-- `hrnet/docs/performance-report.md` est vide.
-- Le message du commit de `react-conversion` annonce un score Lighthouse ; ce chiffre n'a pas été vérifié et n'est pas repris ici.
-- Dans `employee-list.html`, le titre est ouvert par `<h1>` et fermé par `</h3>`.
-- `hrnet/README.md` (branche `react-conversion`) est encore le modèle par défaut de Vite.
